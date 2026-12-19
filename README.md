@@ -1,0 +1,11 @@
+<a href="https://ratan-kumar.vercel.app/"><picture><source media="(max-width: 940px)" srcset="assets/profile-mobile.svg"><img src="assets/profile.svg" width="100%" alt="Ratan Kumar · Software developer and computer science student at ABES Engineering College, Ghaziabad. I write JavaScript, C++ and Python, and perform with Samvaad. Stack includes React, Node.js, Tailwind, MongoDB and Git. Visit my portfolio."/></picture></a>
+
+<a href="https://github.com/ratan-02/context-x"><picture><source media="(max-width: 940px)" srcset="assets/context-x-mobile.svg"><img src="assets/context-x.svg" width="100%" alt="Context-X — Finds up to five records that explain a placement decision. Node.js · Gemini"/></picture></a>
+
+<a href="https://ratan-02.github.io/"><picture><source media="(max-width: 940px)" srcset="assets/stepup-mobile.svg"><img src="assets/stepup.svg" width="100%" alt="StepUp Shoes — Filter a 36-shoe collection by category and switch themes. JavaScript · CSS"/></picture></a>
+
+<a href="https://ratan-02.github.io/personal-expense-tracker/"><picture><source media="(max-width: 940px)" srcset="assets/expenses-mobile.svg"><img src="assets/expenses.svg" width="100%" alt="Expense Tracker — Set a monthly budget and see where your money goes. JavaScript · HTML · CSS"/></picture></a>
+
+<p align="center">
+  <a href="https://ratan-kumar.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ratann-kumar/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://leetcode.com/u/ratanhere/">LeetCode</a> &nbsp; · &nbsp; <a href="https://www.kaggle.com/ratanhere">Kaggle</a> &nbsp; · &nbsp; <a href="https://ratan-kumar.vercel.app/contact">Contact</a>
+</p>
