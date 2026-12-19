@@ -7,5 +7,6 @@
 <a href="https://ratan-02.github.io/personal-expense-tracker/"><picture><source media="(max-width: 940px)" srcset="assets/expenses-mobile.svg"><img src="assets/expenses.svg" width="100%" alt="Expense Tracker — Set a monthly budget and see where your money goes. JavaScript · HTML · CSS"/></picture></a>
 
 <p align="center">
-  <a href="https://ratan-kumar.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ratann-kumar/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://leetcode.com/u/ratanhere/">LeetCode</a> &nbsp; · &nbsp; <a href="https://www.kaggle.com/ratanhere">Kaggle</a> &nbsp; · &nbsp; <a href="https://ratan-kumar.vercel.app/contact">Contact</a>
+  <a href="https://ratan-kumar.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://github.com/ratan-02">GitHub</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ratann-kumar/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/ratanhere/">Instagram</a> &nbsp; · &nbsp; <a href="https://ratan-kumar.vercel.app/contact">Contact</a><br>
+  <a href="https://leetcode.com/u/ratanhere/">LeetCode</a> &nbsp; · &nbsp; <a href="https://www.hackerrank.com/profile/kumarratan2006">HackerRank</a> &nbsp; · &nbsp; <a href="https://www.codechef.com/users/ratan_cse">CodeChef</a> &nbsp; · &nbsp; <a href="https://www.geeksforgeeks.org/profile/ratanhere">GeeksforGeeks</a> &nbsp; · &nbsp; <a href="https://www.kaggle.com/ratanhere">Kaggle</a>
 </p>
