@@ -2,7 +2,7 @@
 
 <a href="https://github.com/ratan-02/webcam-controls"><picture><source media="(max-width: 940px)" srcset="assets/camera-mobile.svg"><img src="assets/camera.svg" width="100%" alt="Camera Controls v0.1 — Python desktop app for webcam brightness, sharpness and mirroring."/></picture></a>
 
-<a href="https://github.com/ratan-02/context-x"><picture><source media="(max-width: 940px)" srcset="assets/context-x-mobile.svg"><img src="assets/context-x.svg" width="100%" alt="Context-X — Finds up to five records that explain a placement decision. Node.js · Gemini"/></picture></a>
+<a href="https://github.com/ratan-02/context-x"><picture><source media="(max-width: 940px)" srcset="assets/context-x-mobile.svg"><img src="assets/context-x.svg" width="100%" alt="Context-X v8 — Checks placement eligibility and cites the records that support each decision. Node.js · Gemini"/></picture></a>
 
 <a href="https://ratan-02.github.io/"><picture><source media="(max-width: 940px)" srcset="assets/stepup-mobile.svg"><img src="assets/stepup.svg" width="100%" alt="StepUp Shoes — Filter a 36-shoe collection by category and switch themes. JavaScript · CSS"/></picture></a>
 
